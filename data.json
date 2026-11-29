@@ -1,0 +1,77 @@
+[
+    {
+        "info": {
+            "satname": "SPACE STATION",
+            "satid": 25544,
+            "transactionscount": 0
+        },
+        "positions": [
+            {
+                "satlatitude": 1.6968574,
+                "satlongitude": 159.20789788,
+                "sataltitude": 419.18,
+                "azimuth": 296.22,
+                "elevation": -55.73,
+                "ra": 358.26335951,
+                "dec": -21.46240108,
+                "timestamp": 1795947237,
+                "eclipsed": true
+            },
+            {
+                "satlatitude": 1.64591069,
+                "satlongitude": 159.2438171,
+                "sataltitude": 419.19,
+                "azimuth": 296.16,
+                "elevation": -55.74,
+                "ra": 358.28990137,
+                "dec": -21.49412898,
+                "timestamp": 1795947238,
+                "eclipsed": true
+            }
+        ]
+    },
+    {
+        "coord": {
+            "lon": 72.7512,
+            "lat": 33.7709
+        },
+        "weather": [
+            {
+                "id": 804,
+                "main": "Clouds",
+                "description": "overcast clouds",
+                "icon": "04n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 290.39,
+            "feels_like": 289.37,
+            "temp_min": 290.39,
+            "temp_max": 290.39,
+            "pressure": 1021,
+            "humidity": 46,
+            "sea_level": 1021,
+            "grnd_level": 965
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 0.9,
+            "deg": 24,
+            "gust": 1
+        },
+        "clouds": {
+            "all": 89
+        },
+        "dt": 1795960361,
+        "sys": {
+            "country": "PK",
+            "sunrise": 1795917227,
+            "sunset": 1795953657
+        },
+        "timezone": 18000,
+        "id": 1162738,
+        "name": "Wah",
+        "cod": 200
+    }
+]

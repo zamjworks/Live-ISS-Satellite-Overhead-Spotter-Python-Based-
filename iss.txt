@@ -1,0 +1,2 @@
+
+Your current latitude and longitude is: [33.7709, 72.7512]

@@ -1,0 +1,90 @@
+[
+    {
+        "coord": {
+            "lon": 72.7512,
+            "lat": 33.7709
+        },
+        "weather": [
+            {
+                "id": 804,
+                "main": "Clouds",
+                "description": "overcast clouds",
+                "icon": "04n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 290.39,
+            "feels_like": 289.37,
+            "temp_min": 290.39,
+            "temp_max": 290.39,
+            "pressure": 1021,
+            "humidity": 46,
+            "sea_level": 1021,
+            "grnd_level": 965
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 0.9,
+            "deg": 24,
+            "gust": 1
+        },
+        "clouds": {
+            "all": 89
+        },
+        "dt": 1795960361,
+        "sys": {
+            "country": "PK",
+            "sunrise": 1795917227,
+            "sunset": 1795953657
+        },
+        "timezone": 18000,
+        "id": 1162738,
+        "name": "Wah",
+        "cod": 200
+    },
+    {
+        "coord": {
+            "lon": 72.7512,
+            "lat": 33.7709
+        },
+        "weather": [
+            {
+                "id": 804,
+                "main": "Clouds",
+                "description": "overcast clouds",
+                "icon": "04n"
+            }
+        ],
+        "base": "stations",
+        "main": {
+            "temp": 289.55,
+            "feels_like": 288.42,
+            "temp_min": 289.55,
+            "temp_max": 289.55,
+            "pressure": 1021,
+            "humidity": 45,
+            "sea_level": 1021,
+            "grnd_level": 965
+        },
+        "visibility": 10000,
+        "wind": {
+            "speed": 1.43,
+            "deg": 53,
+            "gust": 1.45
+        },
+        "clouds": {
+            "all": 92
+        },
+        "dt": 1795963328,
+        "sys": {
+            "country": "PK",
+            "sunrise": 1795917227,
+            "sunset": 1795953657
+        },
+        "timezone": 18000,
+        "id": 1162738,
+        "name": "Wah",
+        "cod": 200
+    }
+]
